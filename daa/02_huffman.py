@@ -1,7 +1,5 @@
 import heapq
 from collections import Counter
-
-
 class Node:
     def __init__(self, char, freq, left=None, right=None):
         self.char = char
@@ -12,7 +10,6 @@ class Node:
     def __lt__(self, other):
         return self.freq < other.freq
 
-
 def build_codes(node, code="", result=None):
     if result is None:
         result = {}
@@ -22,7 +19,6 @@ def build_codes(node, code="", result=None):
         build_codes(node.left, code + "0", result)
         build_codes(node.right, code + "1", result)
     return result
-
 
 text = input("Enter text: ")
 if not text:

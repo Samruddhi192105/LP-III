@@ -1,4 +1,4 @@
-# Minimize y = (x + 3)^2 using gradient descent.
+
 x = 2.0
 learning_rate = 0.1
 iterations = 100
